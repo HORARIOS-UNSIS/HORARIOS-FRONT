@@ -1,6 +1,6 @@
 <template>
   <div class="login-container">
-    <!-- Fondo decorativo con elementos animados -->
+
     <div class="background-decoration">
       <div class="circle circle-1"></div>
       <div class="circle circle-2"></div>
@@ -9,7 +9,6 @@
       <div class="shape shape-2"></div>
     </div>
 
-    <!-- Contenido principal -->
     <div class="login-content">
       <!-- Lado izquierdo: Bienvenida -->
       <div class="welcome-section">
@@ -30,10 +29,10 @@
           <div class="form-group">
             <label for="email">Usuario</label>
             <div class="input-wrapper">
-              <input 
-                v-model="email" 
-                type="email" 
-                id="email" 
+              <input
+                v-model="email"
+                type="email"
+                id="email"
                 placeholder="usuario@unsis.edu"
                 required
               />
@@ -44,10 +43,10 @@
           <div class="form-group">
             <label for="password">Contraseña</label>
             <div class="input-wrapper">
-              <input 
-                v-model="password" 
-                type="password" 
-                id="password" 
+              <input
+                v-model="password"
+                type="password"
+                id="password"
                 placeholder="••••••••"
                 required
               />

@@ -1,48 +1,105 @@
-# disenos
+# Horarios-Front
 
-This template should help get you started developing with Vue 3 in Vite.
+**Descripción:**
+- Proyecto frontend en Vite (Vue) para la aplicación "Horarios".
+- Interfaz para gestión y programación de exámenes.
 
-## Recommended IDE Setup
+**Roles Autorizados:**
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+    Servicios Escolares - Acceso completo a todos los exámenes de todas las carreras
+    Jefe de Carrera - Acceso limitado a exámenes y materias de su carrera asignada
 
-## Recommended Browser Setup
+**Usuarios de Demostración:**
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) 
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+Rol 	Email 	Contraseña
+Servicios Escolares 	servicios@unsis.edu 	pass123
+Jefe (Informática) 	jefe.informatica@unsis.edu 	pass123
+Jefe (Medicina) 	jefe.medicina@unsis.edu 	pass123
+**Estructura del proyecto:**
 
-## Type Support for `.vue` Imports in TS
+```
+.
+├── .editorconfig
+├── .gitignore
+├── .vscode/
+├── index.html
+├── package.json
+├── package-lock.json
+├── public/
+├── README.md
+├── src/
+│   ├── App.vue
+│   ├── main.js
+│   ├── components/
+│   │   └── Modal.vue
+│   ├── config/
+│   │   └── database.ts
+│   ├── database/
+│   │   └── schema.sql
+│   ├── router/
+│   │   └── index.js
+│   ├── services/
+│   │   ├── apiService.ts
+│   │   ├── dataService.ts
+│   │   └── examService.ts
+│   ├── views/
+│   │   ├── DashboardAdmin.vue
+│   │   ├── Dashboard/
+│   │   │   ├── Dashboard.vue
+│   │   │   └── Dashboard.css
+│   │   ├── ExamProgress/
+│   │   │   ├── ExamProgress.vue
+│   │   │   └── ExamProgress.css
+│   │   ├── Login/
+│   │   │   ├── Login.vue
+│   │   │   └── Login.css
+│   │   ├── NewExam/
+│   │   │   ├── NewExam.vue
+│   │   │   └── NewExam.css
+│   │   ├── ScheduleExams/
+│   │   │   ├── ScheduleExams.vue
+│   │   │   └── SheduleExams.css
+│   │   └── Signup/
+│   │       ├── Signup.vue
+│   │       └── Signup.css
+│   └── __tests__/
+│       └── App.spec.ts
+├── tsconfig.json
+├── vite.config.ts
+└── vitest.config.ts
+```
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+**Instalación (desarrollo):**
+- Instalar dependencias:
 
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
+```powershell
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+**Comandos útiles:**
+- Iniciar servidor de desarrollo:
 
-```sh
+```powershell
 npm run dev
 ```
 
-### Type-Check, Compile and Minify for Production
+- Ejecutar tests (Vitest):
 
-```sh
+```powershell
+npm run test
+```
+
+- Construir para producción:
+
+```powershell
 npm run build
 ```
 
-### Run Unit Tests with [Vitest](https://vitest.dev/)
+**Notas de desarrollo:**
+- El proyecto usa Vite con Vue. Revisa `vite.config.ts` y `package.json` para scripts y configuraciones.
+- Archivos principales de entrada: `index.html` y `src/main.js`.
+- Rutas de la aplicación están en `src/router/index.js`.
+- Servicios para llamadas a API en `src/services/`.
 
-```sh
-npm run test:unit
-```
+**Contribuciones:**
+- Crear ramas por feature/bugfix y enviar PR a `main`.
